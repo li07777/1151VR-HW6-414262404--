@@ -251,8 +251,8 @@ GameDirector 負責管理遊戲狀態、分數和剩餘時間。
 
 **GitHub Repository：**
 
-（請填入 HW6 GitHub 網址）
+https://github.com/li07777/1151VR-HW6-414262404--
 
 **YouTube 遊戲展示影片：**
 
-（請填入 HW6 YouTube 網址）
+https://youtu.be/sLcz-I_gXMM
