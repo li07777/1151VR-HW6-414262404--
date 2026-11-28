@@ -198,19 +198,22 @@ GameDirector 負責管理遊戲狀態、分數和剩餘時間。
 
 ### 9.1 九宮格舞台與 3D 籐籃
 
-（插入專案場景截圖）
+<img width="2880" height="1704" alt="image" src="https://github.com/user-attachments/assets/452dd3b4-f8b3-4d83-9cdc-3aa285a7ac37" />
+
 
 ### 9.2 Apple 與 Bomb 隨機掉落
 
-（插入物品掉落截圖）
+<img width="1572" height="890" alt="image" src="https://github.com/user-attachments/assets/adf8b096-0168-42cd-a54b-74e4d5e8579b" />
 
 ### 9.3 接住物品與分數更新
 
-（插入 Score、Timer 截圖）
+<img width="1606" height="918" alt="image" src="https://github.com/user-attachments/assets/8a0f5fcc-8f28-456e-8c03-3061fbde6b19" />
+
 
 ### 9.4 遊戲結束畫面
 
-（插入 TIME UP! 與 Final Score 截圖）
+<img width="1610" height="918" alt="image" src="https://github.com/user-attachments/assets/e25acf0f-8fbc-445e-a61d-501ddc71d31f" />
+
 
 ## 十、製作過程遇到的問題
 
@@ -253,11 +256,3 @@ GameDirector 負責管理遊戲狀態、分數和剩餘時間。
 **YouTube 遊戲展示影片：**
 
 （請填入 HW6 YouTube 網址）
-
----
-
-**課程：1151 虛擬實境遊戲設計**
-
-**輔仁大學 資工二乙 李姍霓**
-
-**學號：414262404**
